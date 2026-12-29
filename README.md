@@ -1,5 +1,5 @@
 # 📊 AI Data Analyzer
-🌐 **Live Demo:** https://data-analyzer-9jps.onrender.com
+🌐 **Live Demo:** https://dataanalyzer.jswlom.space
 
 An AI-powered data analysis tool built with FastAPI, Groq LLaMA, and Chart.js.
 ...rest of your readme
